@@ -1,2 +1,2 @@
 # As minhas receitas
-eceitas da aula 2 
+Receitas da aula 2 
