@@ -1,2 +1,2 @@
 # Pudim
-- 4 ovos
+- 6 ovos
