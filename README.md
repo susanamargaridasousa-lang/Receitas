@@ -1,4 +1,4 @@
-# Receitas de Verão e Inverno
+# Receitas de Outono
 Receitas da aula 2 - Receitas de Família
 Receitas do curso de GitHub
 Inclui sobremesas e sopas
